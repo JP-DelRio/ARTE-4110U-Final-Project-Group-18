@@ -1,21 +1,31 @@
 species,genus,recall
-European Bee-eater,Merops,0.0
-White-fronted Bee-eater,Merops,0.0
-African Emerald Cuckoo,Chrysococcyx,0.0
-Dideric Cuckoo,Chrysococcyx,0.0
 Brown Woodland-Warbler,Phylloscopus,0.0
-Gray-backed Camaroptera,Camaroptera,0.0
-African Pied Wagtail,Motacilla,0.0
-Willow Warbler,Phylloscopus,0.0
-Cape Robin-Chat,Cossypha,0.0
-White-browed Robin-Chat,Cossypha,0.0
+Klaas's Cuckoo,Chrysococcyx,0.0
+Red-fronted Tinkerbird,Pogoniulus,0.0
 Lesser Striped Swallow,Cecropis,0.0
-Western Yellow Wagtail,Motacilla,0.1111111111111111
-Green-backed Camaroptera,Camaroptera,0.1111111111111111
-Red-eyed Dove,Streptopelia,0.1111111111111111
-Blue-cheeked Bee-eater,Merops,0.1111111111111111
-Klaas's Cuckoo,Chrysococcyx,0.2222222222222222
-Red-rumped Swallow,Cecropis,0.2222222222222222
-Laughing Dove,Streptopelia,0.4444444444444444
-Ring-necked Dove,Streptopelia,0.6666666666666666
-Rattling Cisticola,Cisticola,0.6666666666666666
+Brown-crowned Tchagra,Tchagra,0.0
+Cape Robin-Chat,Cossypha,0.043478260869565216
+African Pied Wagtail,Motacilla,0.15384615384615385
+Blue-cheeked Bee-eater,Merops,0.15384615384615385
+Singing Cisticola,Cisticola,0.2727272727272727
+White-browed Robin-Chat,Cossypha,0.2857142857142857
+Emerald-spotted Wood-Dove,Turtur,0.3
+Dideric Cuckoo,Chrysococcyx,0.3076923076923077
+Green-backed Camaroptera,Camaroptera,0.3333333333333333
+Black-crowned Tchagra,Tchagra,0.35294117647058826
+Western Yellow Wagtail,Motacilla,0.43478260869565216
+Yellow-rumped Tinkerbird,Pogoniulus,0.47619047619047616
+Tambourine Dove,Turtur,0.5
+Black Cuckoo,Cuculus,0.5
+Rattling Cisticola,Cisticola,0.5217391304347826
+Red-chested Cuckoo,Cuculus,0.5263157894736842
+Laughing Dove,Streptopelia,0.5294117647058824
+Red-eyed Dove,Streptopelia,0.5454545454545454
+Tropical Boubou,Laniarius,0.5625
+White-fronted Bee-eater,Merops,0.625
+European Bee-eater,Merops,0.6956521739130435
+Gray-backed Camaroptera,Camaroptera,0.6956521739130435
+Red-rumped Swallow,Cecropis,0.782608695652174
+Willow Warbler,Phylloscopus,0.8260869565217391
+Ring-necked Dove,Streptopelia,0.8333333333333334
+African Emerald Cuckoo,Chrysococcyx,0.8666666666666667

@@ -1,21 +1,31 @@
 species_code,species_name,genus,recordings
-eubeat1,European Bee-eater,Merops,60
-bcbeat1,Blue-cheeked Bee-eater,Merops,60
+eubeat1,European Bee-eater,Merops,150
+bcbeat1,Blue-cheeked Bee-eater,Merops,81
 wfbeat1,White-fronted Bee-eater,Merops,48
-rindov,Ring-necked Dove,Streptopelia,60
-laudov1,Laughing Dove,Streptopelia,60
-reedov1,Red-eyed Dove,Streptopelia,60
-afecuc1,African Emerald Cuckoo,Chrysococcyx,60
-didcuc1,Dideric Cuckoo,Chrysococcyx,60
+rindov,Ring-necked Dove,Streptopelia,116
+laudov1,Laughing Dove,Streptopelia,109
+reedov1,Red-eyed Dove,Streptopelia,70
+afecuc1,African Emerald Cuckoo,Chrysococcyx,90
+didcuc1,Dideric Cuckoo,Chrysococcyx,79
 klacuc1,Klaas's Cuckoo,Chrysococcyx,56
-eaywag1,Western Yellow Wagtail,Motacilla,60
-afpwag1,African Pied Wagtail,Motacilla,60
-wlwwar,Willow Warbler,Phylloscopus,60
+eaywag1,Western Yellow Wagtail,Motacilla,150
+afpwag1,African Pied Wagtail,Motacilla,81
+wlwwar,Willow Warbler,Phylloscopus,150
 brwwar1,Brown Woodland-Warbler,Phylloscopus,40
-gnbcam2,Gray-backed Camaroptera,Camaroptera,60
-grbcam1,Green-backed Camaroptera,Camaroptera,60
-carcha1,Cape Robin-Chat,Cossypha,60
-wbrcha2,White-browed Robin-Chat,Cossypha,60
-rerswa1,Red-rumped Swallow,Cecropis,60
+gnbcam2,Gray-backed Camaroptera,Camaroptera,150
+grbcam1,Green-backed Camaroptera,Camaroptera,94
+carcha1,Cape Robin-Chat,Cossypha,150
+wbrcha2,White-browed Robin-Chat,Cossypha,132
+rerswa1,Red-rumped Swallow,Cecropis,150
 lessts1,Lesser Striped Swallow,Cecropis,40
-ratcis1,Rattling Cisticola,Cisticola,60
+ratcis1,Rattling Cisticola,Cisticola,150
+sincis1,Singing Cisticola,Cisticola,68
+reccuc1,Red-chested Cuckoo,Cuculus,122
+blacuc1,Black Cuckoo,Cuculus,76
+yertin1,Yellow-rumped Tinkerbird,Pogoniulus,134
+reftin1,Red-fronted Tinkerbird,Pogoniulus,59
+bkctch1,Black-crowned Tchagra,Tchagra,109
+brctch1,Brown-crowned Tchagra,Tchagra,62
+tamdov1,Tambourine Dove,Turtur,97
+eswdov1,Emerald-spotted Wood-Dove,Turtur,63
+trobou1,Tropical Boubou,Laniarius,98

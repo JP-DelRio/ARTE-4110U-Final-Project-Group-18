@@ -23,7 +23,17 @@
     "wbrcha2",
     "rerswa1",
     "lessts1",
-    "ratcis1"
+    "ratcis1",
+    "sincis1",
+    "reccuc1",
+    "blacuc1",
+    "yertin1",
+    "reftin1",
+    "bkctch1",
+    "brctch1",
+    "tamdov1",
+    "eswdov1",
+    "trobou1"
   ],
   "selected_genera": [
     "Merops",
@@ -34,9 +44,14 @@
     "Camaroptera",
     "Cossypha",
     "Cecropis",
-    "Cisticola"
+    "Cisticola",
+    "Cuculus",
+    "Pogoniulus",
+    "Tchagra",
+    "Turtur",
+    "Laniarius"
   ],
-  "recordings_per_species_cap": 60,
+  "recordings_per_species_cap": 150,
   "split": {
     "train": 0.7,
     "validation": 0.15,
@@ -45,7 +60,7 @@
   "sample_rate": 32000,
   "clip_seconds": 5,
   "n_mels": 96,
-  "max_epochs": 15,
+  "max_epochs": 40,
   "batch_size": 16,
   "models": [
     "SmallCNN trained from scratch",
