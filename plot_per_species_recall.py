@@ -43,4 +43,8 @@ for side in ["top", "right", "left"]:
     ax.spines[side].set_visible(False)
 ax.tick_params(axis="y", length=0)
 ax.legend(loc="lower right", frameon=False)
-fig.t
+fig.tight_layout()
+
+out = RESULTS / "per_species_recall.png"
+fig.savefig(out, dpi=200)
+print("Saved", out)
