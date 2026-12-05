@@ -1,5 +1,13 @@
-# Install a matched torch/torchvision pair for your platform using pytorch.org/get-started/locally/.
-torch>=2.5,<3
-torchvision>=0.20,<1
-numpy>=1.26,<3
-Pillow>=10,<14
+# DeepBeak dependencies (Python 3.13, CPU build of PyTorch)
+torch==2.7.1
+torchvision==0.22.1
+numpy>=2.5.4
+pandas>=3.1.1
+matplotlib>=3.11.2
+librosa>=1.0.1
+soundfile
+scikit-learn>=1.9.1
+kagglehub>=1.0.3
+tqdm
+jupyter>=1.1.1
+notebook>=7.6.5
