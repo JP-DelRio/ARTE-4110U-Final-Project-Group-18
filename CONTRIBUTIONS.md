@@ -31,6 +31,5 @@ sections they owned. It matches the Git history and Section 9 of the final repor
 
 ## Use of generative AI
 
-Washma used Claude (Anthropic) to check the report and repository against the rubric,
-to help write `plot_per_species_recall.py` and `predict.py`, and to draft `README.md`.
-She ran, tested and committed these files and wrote the error analysis herself.
+ Claude (Anthropic) guided with drafting this README as per the rubrics, plot_per_species_recall.py and predict.py were marked and critiqued with AI. The team ran and checked them and used it for feedback.
+
