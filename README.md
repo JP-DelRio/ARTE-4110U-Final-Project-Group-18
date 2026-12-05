@@ -166,5 +166,5 @@ still gets a label.
 - K. He, X. Zhang, S. Ren, and J. Sun, "Deep Residual Learning for Image Recognition," CVPR 2016.
   The ResNet18 model and its ImageNet weights come from torchvision.
 - The course's PyTorch starter repository, kept in `pytorch/`.
-- Generative AI: Claude (Anthropic) helped draft this README, `plot_per_species_recall.py`
-  and `predict.py`. The team ran and checked them.
+- Generative AI: Claude (Anthropic) guided with drafting this README as per the rubrics, `plot_per_species_recall.py`
+  and `predict.py` were marked and critiqued with AI. The team ran and checked them and used it for feedback.
